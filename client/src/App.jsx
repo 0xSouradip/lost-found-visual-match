@@ -209,7 +209,7 @@ export default function App() {
 
       <footer>
         <p>
-          Lost &amp; Found Visual Match &bull; Multimodal AI project built by <b>Souradip Ghosh</b>, <b>Angshu Sarkar</b>, and <b>Sneha Mukherjee</b>.
+          Lost &amp; Found Visual Match &bull; Multimodal AI project built by <b>Souradip Ghosh</b>, <b>Angshu Sarkar</b>, <b>Sneha Mukherjee</b>, and <b>Ambrish Singh</b>.
         </p>
         <p className="small muted">
           <a href="https://github.com/0xSouradip/lost-found-visual-match" target="_blank" rel="noreferrer">
@@ -658,6 +658,16 @@ function TeamView() {
       skills: 'UI/UX Workflows · Accessibility (WCAG) · Claim Verification · State Trapping',
       github: 'https://github.com/0xSouradip/lost-found-visual-match',
       email: 'mailto:snehamukherjee387@gmail.com'
+    },
+    {
+      name: 'Ambrish Singh',
+      role: 'Mechanical Engineering Student',
+      photo: `${base}team/ambrish.jpg`,
+      photoPosition: 'center 58%',
+      bio: 'Mechanical engineering student contributing to the Lost & Found Visual Match team with engineering perspective, product testing, and real-world campus deployment insights.',
+      skills: 'Mechanical Engineering · Product Testing · System Design',
+      github: 'https://github.com/i0ambrish',
+      email: null
     }
   ];
 
@@ -675,6 +685,7 @@ function TeamView() {
                 className="team-avatar"
                 src={m.photo}
                 alt={m.name}
+                style={m.photoPosition ? { objectPosition: m.photoPosition } : undefined}
                 onError={(e) => { e.target.style.display = 'none'; }}
               />
               <div className="team-name">{m.name}</div>

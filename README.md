@@ -151,15 +151,15 @@ Open `http://localhost:3001` to use the built app served by Express.
 
 We are a group of passionate engineering students dedicated to creating intelligent, privacy-first technologies using multimodal AI and modern web architectures.
 
-| <img src="assets/team/souradip.jpg" width="130" height="130" style="border-radius: 50%; object-fit: cover; object-position: 78% 25%;"> | <img src="assets/team/angshu.jpg" width="130" height="130" style="border-radius: 50%; object-fit: cover; object-position: center 20%;"> | <img src="assets/team/sneha.png" width="130" height="130" style="border-radius: 50%; object-fit: cover; object-position: center 15%;"> |
-| :---: | :---: | :---: |
-| **SOURADIP GHOSH** | **ANGSHU SARKAR** | **SNEHA MUKHERJEE** |
-| **Lead Engineer & AI Architect** | **Frontend Engineer** | **Frontend Engineer** |
-| *Engineering Student* | *Engineering Student* | *Engineering Student* |
-| CLIP vector embeddings, multimodal ranking algorithm & backend architecture | Responsive React UI, oceanic design system & visual scoring bars | User workflows, accessibility (WCAG), state trapping & claim verification |
-| [GitHub](https://github.com/0xSouradip) • [Email](mailto:ghoshsouradip02@gmail.com) | [GitHub](https://github.com/0xSouradip/lost-found-visual-match) • [Email](mailto:sarkarangshu04@gmail.com) | [GitHub](https://github.com/0xSouradip/lost-found-visual-match) • [Email](mailto:snehamukherjee387@gmail.com) |
+| <img src="assets/team/souradip.jpg" width="130" height="130" style="border-radius: 50%; object-fit: cover; object-position: 78% 25%;"> | <img src="assets/team/angshu.jpg" width="130" height="130" style="border-radius: 50%; object-fit: cover; object-position: center 20%;"> | <img src="assets/team/sneha.png" width="130" height="130" style="border-radius: 50%; object-fit: cover; object-position: center 15%;"> | <img src="assets/team/ambrish.jpg" width="130" height="130" style="border-radius: 50%; object-fit: cover; object-position: center 58%;"> |
+| :---: | :---: | :---: | :---: |
+| **SOURADIP GHOSH** | **ANGSHU SARKAR** | **SNEHA MUKHERJEE** | **AMBRISH SINGH** |
+| **Lead Engineer & AI Architect** | **Frontend Engineer** | **Frontend Engineer** | **Team Member** |
+| *Engineering Student* | *Engineering Student* | *Engineering Student* | *Mechanical Engineering Student* |
+| CLIP vector embeddings, multimodal ranking algorithm & backend architecture | Responsive React UI, oceanic design system & visual scoring bars | User workflows, accessibility (WCAG), state trapping & claim verification | Engineering perspective, product testing & campus deployment insights |
+| [GitHub](https://github.com/0xSouradip) • [Email](mailto:ghoshsouradip02@gmail.com) | [GitHub](https://github.com/0xSouradip/lost-found-visual-match) • [Email](mailto:sarkarangshu04@gmail.com) | [GitHub](https://github.com/0xSouradip/lost-found-visual-match) • [Email](mailto:snehamukherjee387@gmail.com) | [GitHub](https://github.com/i0ambrish) |
 
 ---
 
 ## 📄 License & Citation
-Developed by **Souradip Ghosh**, **Angshu Sarkar**, and **Sneha Mukherjee** for **Lost & Found — Visual Match**.
+Developed by **Souradip Ghosh**, **Angshu Sarkar**, **Sneha Mukherjee**, and **Ambrish Singh** for **Lost & Found — Visual Match**.
